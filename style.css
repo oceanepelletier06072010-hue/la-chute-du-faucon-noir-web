@@ -1,0 +1,189 @@
+
+.black-ops-one-regular {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.ibm-plex-mono-bold {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+.ibm-plex-mono-bold-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+	
+
+body {
+	background-color: ivory;
+}
+
+
+h1 {
+	text-align: center;
+	text-decoration: underline;
+	color: black;
+	font-family: "Black Ops One", sans-serif;
+	font-weight: 700;
+	font-size: 50px;
+}
+
+
+img { 
+display: block; 
+margin-left: auto; 
+margin-right: auto;
+}
+
+
+ul {
+	text-align: left;
+	color: Black;
+	font-family: "IBM Plex Mono", sans-serif;
+	font-weight: 700;
+	font-size: 18px;
+}
+
+
+p {
+	font-family: "IBM Plex Mono", monospace;
+	font-weight: 500;
+	font-size: 15px;
+}
+
+
+.genre {
+	font-size: 25px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	color: darkOlivegreen;
+}
+
+
+.realisateur {
+	font-size: 25px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	color: darkOlivegreen;
+}
+
+.ridley {
+	display: flex;
+	justify-content: space-between;
+	gap: 15px;
+	text-align: center;
+	margin-top: 20px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+
+.realisateur1 {
+	width: 18%;
+}
+
+.realisateur1 img {
+	width: 100%;
+	max-width: 250px;
+	height: auto;
+}
+
+.texte {
+	text-align: left;
+	color: Black;
+	font-family: "IBM Plex Mono", sans-serif;
+	font-weight: 700;
+	font-size: 18px;
+}
+
+
+.resume {
+	font-size: 25px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	color: darkOlivegreen;
+}
+
+
+.acteurs {
+	font-size: 25px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	color: darkOlivegreen;
+}
+
+
+.galerie {
+	display: flex;
+	justify-content: space-between;
+	gap: 15px;
+	text-align: center;
+	margin-top: 20px;
+}
+
+.element {
+	width: 18%;
+}
+
+.element img {
+	width: 100%;
+	max-width: 250px;
+	height: auto;
+}
+
+
+.galerie1 {
+	display: flex;
+	justify-content: space-between;
+	gap: 15px;
+	text-align: center;
+	margin-top: 30px;
+}
+
+.element1 {
+	width: 30%;
+}
+
+.element1 img {
+	width: 100%;
+	max-width: 250px;
+	height: auto;
+	object-fit: cover;
+}
+
+.element1 img {
+	max-width: 250px;
+	height: 352px;
+	object-fit: cover;
+}
+
+
+video {
+	width: 1000px;
+	height: 300px;
+	margin: 30px auto;
+	border-radius: 8px;
+	height: auto;
+	display: block;
+}
+
+
+a {
+	margin: auto;
+	color: darkOlivegreen;
+	font-family: "IBM Plex Mono", sans-serif;
+	font-weight: 700;
+	font-size: 18px;	
+}
+
+
+h3 {
+	text-align: left;
+	color: DarkKhaki;
+	font-family: "IBM Plex Mono", sans-serif;
+	font-weight: 700;
+	font-size: 18px;
+}
+	
